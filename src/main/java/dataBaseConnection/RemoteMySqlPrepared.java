@@ -1,12 +1,13 @@
 package dataBaseConnection;
 import org.jdbi.v3.core.Jdbi;
 
+
 public class RemoteMySqlPrepared {
     public static void main(String[] args) {
         // 1- Remote MySQL database connection details
         String url = "jdbc:mysql://remotedatabase-begko.g.aivencloud.com:16121/defaultdb?useSSL=true";
         String user = "avnadmin";
-        String pass = "AVNS_gHYKyNBZJ_bAnGJssWh";
+        String pass = "*******";
 
         Jdbi jdbi = Jdbi.create(url, user, pass);
 
