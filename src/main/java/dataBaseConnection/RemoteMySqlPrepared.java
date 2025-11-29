@@ -1,6 +1,7 @@
 package dataBaseConnection;
 import org.jdbi.v3.core.Jdbi;
 
+
 public class RemoteMySqlPrepared {
     public static void main(String[] args) {
         // 1- Remote MySQL database connection details
